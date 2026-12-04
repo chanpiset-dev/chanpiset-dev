@@ -9,7 +9,7 @@ My projects explore the intersection of mathematical theory, practical data anal
 | Project | Description | Links |
 |---|---|---|
 | **Heat Equation** | Interactive exposition of the heat equation with dynamic singularities, mathematical proofs, and numerical experiments. | [Website](https://chanpiset-dev.github.io/heat-equation-interactive/) · [Source](https://github.com/chanpiset-dev/heat-equation-interactive) |
-| **Stochastic Analysis** | A self-contained interactive textbook on stochastic analysis, combining mathematical theory, proofs, and computational simulations. | [Website](https://chanpiset-dev.github.io/stochastic-analysis/) · [Source](https://github.com/chanpiset-dev/stochastic-analysis) |
+| **Stochastic Analysis** | A self-contained interactive textbook on stochastic analysis, combining mathematical theory, proofs, and computational simulations. | [Website](https://chanpiset-dev.github.io/stochastic-analysis-preview/) · [Source](https://github.com/chanpiset-dev/stochastic-analysis) |
 
 ## Data Science & Analytics
 
