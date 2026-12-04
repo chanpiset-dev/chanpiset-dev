@@ -17,6 +17,7 @@ My projects explore the intersection of mathematical theory, practical data anal
 |---|---|---|
 | **Universal Data Analysis Framework** | A domain-agnostic framework for rigorous, reproducible, and decision-oriented data analysis. | [Website](https://chanpiset-dev.github.io/universal-data-analysis-framework/) · [Source](https://github.com/chanpiset-dev/universal-data-analysis-framework) |
 | **Data Analytics Foundation** | An interactive textbook bridging mathematical statistics, machine learning, practical data analysis, and computational experiments. | [Website](https://chanpiset-dev.github.io/data-analytics-foundation/) · [Source](https://github.com/chanpiset-dev/data-analytics-foundation) |
+| **Decoy Property Detection (UC09)** | A case study of potentially fictitious real estate listings, with interactive analysis and a reproducible Quarto notebook. | [Interactive website](https://chanpiset-dev.github.io/universal-data-analysis-framework/case-studies/uc09-decoy-property/) · [Quarto notebook](https://chanpiset-dev.github.io/universal-data-analysis-framework/case-studies/uc09-decoy-property/analysis-notebook.html) · [Source](https://github.com/chanpiset-dev/universal-data-analysis-framework/tree/case-study/uc09-decoy-property-detection) |
 
 ## Scientific Computing & Development
 
